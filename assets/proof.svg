@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Proof: 7 gym locations on one AI phone line, 5 to 2 cents per call, ~250ns p50 matching, under 2s offline ASL translation, $97K spreadsheet bug found, 5 cloud certifications">
+<title>Proof: 7 gym locations on one AI phone line, 5 to 2 cents per call, ~250ns p50 matching, under 2s offline ASL translation, $97K spreadsheet bug found, 5 cloud certifications</title>
+<style>
+.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.t0{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.10s forwards}.bar0{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 0.50s forwards}.t1{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.22s forwards}.bar1{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 0.62s forwards}.t2{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.34s forwards}.bar2{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 0.74s forwards}.t3{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.46s forwards}.bar3{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 0.86s forwards}.t4{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.58s forwards}.bar4{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 0.98s forwards}.t5{opacity:0;animation:tin .7s cubic-bezier(.2,.7,.2,1) 0.70s forwards}.bar5{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:grow 1.2s ease-out 1.10s forwards}@keyframes tin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes grow{to{transform:scaleX(1)}}.shine{animation:sweep 6s ease-in-out 2s infinite}@keyframes sweep{0%{transform:translateX(0)}60%,100%{transform:translateX(1600px)}}</style>
+
+<defs>
+  <pattern id="gridp" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glowp" cx="0.85" cy="0.1" r="0.7">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edgep" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+    <stop offset="0.45" stop-color="#1e293b" stop-opacity="1"/>
+    <stop offset="1" stop-color="#1e293b" stop-opacity="1"/>
+  </linearGradient>
+  <filter id="blurp" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <clipPath id="clipp"><rect width="1200" height="330" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clipp)">
+  <rect width="1200" height="330" fill="#0a0e16"/>
+  <rect width="1200" height="330" fill="url(#gridp)"/>
+  <rect width="1200" height="330" fill="url(#glowp)"/>
+<text x="40" y="50" class="mono" font-size="13" letter-spacing="3" fill="#38bdf8">PROOF, NOT LOGOS</text><text x="1160" y="50" class="mono" font-size="12.5" fill="#64748b" text-anchor="end">real numbers from production systems and the repos</text>
+<g class="tile t0">
+  <rect x="40" y="72" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="40" y="90" width="3" height="86" rx="1.5" fill="#38bdf8"/>
+  <text x="64" y="128" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">7</text>
+  <text x="64" y="155" class="sans" font-size="16" fill="#94a3b8">gym locations answered by one</text>
+  <text x="64" y="176" class="sans" font-size="16" fill="#94a3b8">AI phone line I built and run</text>
+  <text x="383" y="102" class="mono" font-size="11.5" fill="#38bdf8" text-anchor="end" letter-spacing=".4">voice agent · production</text>
+  <rect x="41" y="192" width="359" height="1.5" fill="#38bdf8" class="bar0" opacity=".7"/>
+</g>
+<g class="tile t1">
+  <rect x="419" y="72" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="419" y="90" width="3" height="86" rx="1.5" fill="#34d399"/>
+  <text x="443" y="128" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">5¢→2¢</text>
+  <text x="443" y="155" class="sans" font-size="16" fill="#94a3b8">cost per call after prompt</text>
+  <text x="443" y="176" class="sans" font-size="16" fill="#94a3b8">caching, from per-turn metrics</text>
+  <text x="762" y="102" class="mono" font-size="11.5" fill="#34d399" text-anchor="end" letter-spacing=".4">latency + cost as metrics</text>
+  <rect x="420" y="192" width="359" height="1.5" fill="#34d399" class="bar1" opacity=".7"/>
+</g>
+<g class="tile t2">
+  <rect x="798" y="72" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="798" y="90" width="3" height="86" rx="1.5" fill="#fbbf24"/>
+  <text x="822" y="128" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">~250ns</text>
+  <text x="822" y="155" class="sans" font-size="16" fill="#94a3b8">p50 order-to-match in a</text>
+  <text x="822" y="176" class="sans" font-size="16" fill="#94a3b8">lock-free C++20 matching engine</text>
+  <text x="1141" y="102" class="mono" font-size="11.5" fill="#fbbf24" text-anchor="end" letter-spacing=".4">LOBEngine · TSan clean</text>
+  <rect x="799" y="192" width="359" height="1.5" fill="#fbbf24" class="bar2" opacity=".7"/>
+</g>
+<g class="tile t3">
+  <rect x="40" y="210" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="40" y="228" width="3" height="86" rx="1.5" fill="#38bdf8"/>
+  <text x="64" y="266" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">&lt;2s</text>
+  <text x="64" y="293" class="sans" font-size="16" fill="#94a3b8">offline ASL ↔ English on a</text>
+  <text x="64" y="314" class="sans" font-size="16" fill="#94a3b8">Raspberry Pi 5, no internet</text>
+  <text x="383" y="240" class="mono" font-size="11.5" fill="#38bdf8" text-anchor="end" letter-spacing=".4">capstone · team of 4</text>
+  <rect x="41" y="330" width="359" height="1.5" fill="#38bdf8" class="bar3" opacity=".7"/>
+</g>
+<g class="tile t4">
+  <rect x="419" y="210" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="419" y="228" width="3" height="86" rx="1.5" fill="#fb7185"/>
+  <text x="443" y="266" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">$97K</text>
+  <text x="443" y="293" class="sans" font-size="16" fill="#94a3b8">undercount found in a client's</text>
+  <text x="443" y="314" class="sans" font-size="16" fill="#94a3b8">spreadsheet while verifying my tool</text>
+  <text x="762" y="240" class="mono" font-size="11.5" fill="#fb7185" text-anchor="end" letter-spacing=".4">bookkeeping · to the penny</text>
+  <rect x="420" y="330" width="359" height="1.5" fill="#fb7185" class="bar4" opacity=".7"/>
+</g>
+<g class="tile t5">
+  <rect x="798" y="210" width="361" height="122" rx="12" fill="#0e1524" stroke="#1e293b"/>
+  <rect x="798" y="228" width="3" height="86" rx="1.5" fill="#34d399"/>
+  <text x="822" y="266" class="sans" font-size="40" font-weight="700" fill="#f1f5f9" letter-spacing="-1">5</text>
+  <text x="822" y="293" class="sans" font-size="16" fill="#94a3b8">cloud certifications:</text>
+  <text x="822" y="314" class="sans" font-size="16" fill="#94a3b8">AWS ×2, Azure, Google Cloud, GitHub</text>
+  <text x="1141" y="240" class="mono" font-size="11.5" fill="#34d399" text-anchor="end" letter-spacing=".4">AWS · Azure · GCP</text>
+  <rect x="799" y="330" width="359" height="1.5" fill="#34d399" class="bar5" opacity=".7"/>
+</g><rect x="-200" y="60" width="160" height="260" fill="url(#shine)" class="shine"/><defs><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".045"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs></g>
+<rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="17.5" fill="none" stroke="url(#edgep)" stroke-width="1.5"/>
+</svg>
