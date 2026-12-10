@@ -219,7 +219,7 @@ def hero():
 
 # ---------------------------------------------------------------- PROOF TILES
 def proof():
-    W, H = 1200, 330
+    W, H = 1200, 356
     uid = "p"
     css = []
     body = [defs_common(W, H, uid)]
@@ -262,10 +262,11 @@ def proof():
 
 
 # ---------------------------------------------------------------- PROJECT CARDS
-def card(name, uid, title, kicker, kcolor, lines, chips, viz_body, viz_css, alt):
+def card(name, uid, title, kicker, kcolor, lines, chips, viz_body, viz_css, alt, side="L"):
     W, H = 590, 300
     css = [viz_css]
-    body = [defs_common(W, H, uid)]
+    ox = 0 if side == "L" else 10
+    body = [f'<g transform="translate({ox} 0)">', defs_common(W, H, uid)]
     body.append(f"""
 <text x="28" y="42" class="mono" font-size="12" letter-spacing="2" fill="{kcolor}">{esc(kicker)}</text>
 <text x="28" y="78" class="sans" font-size="27" font-weight="700" fill="{TEXT}" letter-spacing="-.4">{esc(title)}</text>
@@ -281,7 +282,8 @@ def card(name, uid, title, kicker, kcolor, lines, chips, viz_body, viz_css, alt)
         x += w + 7
     body.append(viz_body)
     body.append(frame_end(W, H, uid))
-    write(name, W, H, "".join(body), "".join(css), alt)
+    body.append("</g>")
+    write(name, 600, H, "".join(body), "".join(css), alt)
 
 
 VX, VY, VW, VH = 372, 92, 193, 140  # viz box (right side, beside text)
@@ -341,7 +343,7 @@ def card_lob():
     card("card-lob.svg", "cl", "LOBEngine", "OPEN SOURCE · C++20", AMBER,
          ["Limit order book + matching engine.", "Zero-allocation hot path, lock-free", "SPSC ring, simulated exchange over", "real UDP (FIX-lite in, ITCH-lite out).", "~250 ns p50 order-to-match."],
          ["C++20", "CMake", "GoogleTest", "TSan/ASan", "UDP"],
-         "".join(g), "".join(css), "LOBEngine: C++20 limit order book and matching engine")
+         "".join(g), "".join(css), "LOBEngine: C++20 limit order book and matching engine", side="R")
 
 
 def card_fraud():
@@ -386,7 +388,7 @@ def card_review():
     card("card-review.svg", "cr", "AI Code Review Pipeline", "OPEN SOURCE · GCP", ROSE,
          ["Multi-agent PR reviewer: security,", "performance and style agents run in", "parallel and pin comments to the exact", "diff line. GitHub webhooks with HMAC", "checks, serverless on Cloud Run."],
          ["Python", "CrewAI", "Claude", "FastAPI", "Cloud Run"],
-         "".join(g), "".join(css), "AI Code Review Pipeline: multi-agent pull request reviewer on GCP")
+         "".join(g), "".join(css), "AI Code Review Pipeline: multi-agent pull request reviewer on GCP", side="R")
 
 
 def card_asl():
@@ -445,7 +447,7 @@ def card_horus():
     card("card-horus.svg", "ch", "Horus", "OPEN SOURCE · AGENTS", AMBER,
          ["Voice-driven desktop assistant with a", "real-time React HUD over WebSockets,", "vector memory in ChromaDB and", "sub-agents for research, code and", "tasks, plus guarded computer use."],
          ["Python", "FastAPI", "Claude", "Whisper", "ChromaDB"],
-         "".join(g), "".join(css), "Horus: voice-driven agentic desktop assistant")
+         "".join(g), "".join(css), "Horus: voice-driven agentic desktop assistant", side="R")
 
 
 def divider(name, label, uid):

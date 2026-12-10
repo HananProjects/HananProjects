@@ -14,14 +14,9 @@
 
 <img src="assets/div-work.svg" width="100%" alt="Selected work">
 
-<p>
-  <a href="https://hananhussain.com/projects/motion-fitness-ai-caller"><img src="assets/card-voice.svg" width="49%" alt="AI phone receptionist"></a>
-  <a href="https://github.com/HananProjects/LOBEngine"><img src="assets/card-lob.svg" width="49%" alt="LOBEngine"></a>
-  <a href="https://github.com/HananProjects/FraudGuard"><img src="assets/card-fraud.svg" width="49%" alt="FraudGuard"></a>
-  <a href="https://github.com/HananProjects/ai-code-review-pipeline"><img src="assets/card-review.svg" width="49%" alt="AI Code Review Pipeline"></a>
-  <a href="https://github.com/HananProjects/English-to-ASL-Translator"><img src="assets/card-asl.svg" width="49%" alt="Offline ASL and English translator"></a>
-  <a href="https://github.com/HananProjects/Horus"><img src="assets/card-horus.svg" width="49%" alt="Horus"></a>
-</p>
+<p><a href="https://hananhussain.com/projects/motion-fitness-ai-caller"><img src="assets/card-voice.svg" width="50%" alt="AI phone receptionist"></a><a href="https://github.com/HananProjects/LOBEngine"><img src="assets/card-lob.svg" width="50%" alt="LOBEngine"></a></p>
+<p><a href="https://github.com/HananProjects/FraudGuard"><img src="assets/card-fraud.svg" width="50%" alt="FraudGuard"></a><a href="https://github.com/HananProjects/ai-code-review-pipeline"><img src="assets/card-review.svg" width="50%" alt="AI Code Review Pipeline"></a></p>
+<p><a href="https://github.com/HananProjects/English-to-ASL-Translator"><img src="assets/card-asl.svg" width="50%" alt="Offline ASL and English translator"></a><a href="https://github.com/HananProjects/Horus"><img src="assets/card-horus.svg" width="50%" alt="Horus"></a></p>
 
 **Also shipped for clients** (private code, live in production)
 - An invoicing and inventory system an auto shop runs every day, later redeployed for a second shop and a retail business. Next.js, TypeScript, hand-written SQL on SQLite.
